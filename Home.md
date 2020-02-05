@@ -11,6 +11,7 @@ The 2020 **S**pacecraft-**A**ssociated **G**enome **A**nalysis (SAGAn) workshop 
 # Wiki contents
 
 * [**Schedule**](schedule)
+* [**Our genomes**](our-genomes)
 * [**Accessing our cloud computers**](accessing-our-cloud-computers)
   * [**Cloud computer links**](cloud-computer-links)
 * [**Reading material**](reading-material)
