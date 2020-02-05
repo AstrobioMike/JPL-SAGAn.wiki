@@ -1,1 +1,1 @@
-[**Home**](home) -- [**Schedule**](schedule) -- [**Reading material**](reading-material) -- [**Bioinformatics tools used**](bioinformatics-tools-used)
+[**Home**](home) -- [**Schedule**](schedule) -- [**Accessing our cloud computers**](accessing-our-cloud-computers) -- [**Reading material**](reading-material) -- [**Bioinformatics tools used**](bioinformatics-tools-used)
