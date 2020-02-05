@@ -4,3 +4,4 @@
   * [**Cloud links**](cloud-computer-links)
 * [**Reading material**](reading-material)
 * [**Bioinformatics tools used**](bioinformatics-tools-used)
+* [**Citing cloud provider**](citing-cloud-provider)
