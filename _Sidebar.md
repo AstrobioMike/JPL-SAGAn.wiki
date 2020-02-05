@@ -1,5 +1,6 @@
 * [**Home**](home)
 * [**Schedule**](schedule)
 * [**Accessing our cloud computers**](accessing-our-cloud-computers)
+  * [**Cloud links**](cloud-computer-links)
 * [**Reading material**](reading-material)
 * [**Bioinformatics tools used**](bioinformatics-tools-used)
