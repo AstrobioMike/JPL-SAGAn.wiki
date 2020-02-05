@@ -4,5 +4,5 @@
 * [CheckM](https://github.com/Ecogenomics/CheckM/wiki) – a set of tools for assessing the quality of genomes ([publication](https://genome.cshlp.org/content/25/7/1043.full))
 * [Bioinformatic Tools (bit)](https://github.com/AstrobioMike/bioinf_tools#bioinformatics-tools-bit) – small set of helper scripts
 * [GToTree](https://github.com/AstrobioMike/GToTree/wiki) – a user-friendly workflow for phylogenomics ([publication](https://doi.org/10.1093/bioinformatics/btz188))
-* [RAST](http://rast.theseed.org/FIG/rast.cgi) – fully automated service for annotating bacterial and archaeal genomes([publication](https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-9-75))
+* [RAST](http://rast.theseed.org/FIG/rast.cgi) – fully automated service for annotating bacterial and archaeal genomes ([publication](https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-9-75))
 
