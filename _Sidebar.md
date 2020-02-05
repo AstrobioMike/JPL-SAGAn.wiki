@@ -1,5 +1,6 @@
 * [**Home**](home)
 * [**Schedule**](schedule)
+* [**Our genomes**](our-genomes)
 * [**Accessing our cloud computers**](accessing-our-cloud-computers)
   * [**Cloud links**](cloud-computer-links)
 * [**Reading material**](reading-material)
