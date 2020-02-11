@@ -1,4 +1,8 @@
-**Will be updated prior to start of workshop.**
+<p align="center">
+<b>Will be updated prior to start of workshop.</b>
+</p>
+
+---
 
 | **User** | Link to Jupyter | IP |
 |:--------|:-------:|:-------:|
