@@ -1,7 +1,6 @@
 * [**Home**](home)
 * [**Schedule**](schedule)
 * [**General assembly and analysis overview**](Bacterial-WGS-assembly-and-analysis-overview)
-* [**Our isolates and groups**](our-isolates-and-groups)
 * [**Accessing our cloud computers**](accessing-our-cloud-computers)
   * [**Cloud links**](cloud-computer-links)
 * [**Reading material**](reading-material)
