@@ -1,5 +1,6 @@
 **This page holds the general overview of our process of going from raw reads through to analyzing an assembled genome.**
 
+---
 Processing code specific to each genome can be found below. Feel free to try to build the commands needed yourself and/or follow along on your appropriate genome page and copy-and-paste at will. This isn't a typing/syntax test, it's more about overall concepts 🙂
 
 [DSM-105190](DSM-105190-example-code)  
@@ -7,6 +8,8 @@ Processing code specific to each genome can be found below. Feel free to try to 
 [DSM-105192](DSM-105192-example-code)  
 [MER-111](MER-111-example-code)  
 [MER-TA-151](MER-TA-151-example-code)  
+
+---
 
 Our general steps include:
 
