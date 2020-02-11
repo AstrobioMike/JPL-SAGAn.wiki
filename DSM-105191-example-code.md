@@ -16,7 +16,7 @@ mkdir raw_reads
 cp /opt/workshop-genome-raw-data/DSM-105191_?.fastq.gz raw_reads/
 ```
 
-## Quality trimming and filtering
+## Quality-trimming and filtering
 
 >**NOTE:** Whenever there is a `\` at the end of some of the lines like in the `bbduk.sh` command below, that can be ignored. It is just there so the command can be copy-and-pasted with no errors. The `\` is a special character telling the command line to ignore the return character that immediately follows it. If that `\` weren't there, the computer would be trying to execute the command before we finished entering all the arguments.
 
