@@ -1,4 +1,3 @@
-* [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) – quality assessment and visualization of high-throughput sequence data
 * [BBDuk](https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/bbduk-guide/) – quality trimming and filtering (part of the [bbmap](https://sourceforge.net/projects/bbmap/) tool set)
 * [SPAdes](http://cab.spbu.ru/software/spades/) – an expansive assembler ([publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3342519/))
 * [CheckM](https://github.com/Ecogenomics/CheckM/wiki) – a set of tools for assessing the quality of genomes ([publication](https://genome.cshlp.org/content/25/7/1043.full))
