@@ -6,7 +6,7 @@
 | 10:00-12:00 pm | [Unix crash course](https://astrobiomike.github.io/unix/unix-intro) |
 | 12:00-12:30 pm | Lunch |
 | 12:30-1:30 pm | Visit JPL SAF and the Center of the Universe! |
-| 1:30-4:30 pm | [Bacterial WGS assembly and analysis](bacterial-wgs-assembly-and-analysis) |
+| 1:30-4:30 pm | [Bacterial WGS assembly and analysis](bacterial-wgs-assembly-and-analysis-overview) |
 
 ### Friday, 14 Feb.
 | **Time** | **Activity** |
