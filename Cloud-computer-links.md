@@ -1,3 +1,5 @@
+**Will be updated prior to start of workshop.**
+
 | **User** | Link to Jupyter | IP |
 |:--------|:-------:|:-------:|
 | Mike Lee | [link](http://129.114.16.131:8000/lab/) | 129.114.16.131 |
