@@ -87,7 +87,10 @@ esearch -query 'Bacillaceae[ORGN] AND "latest refseq"[filter] AND "complete geno
 **Adding a Staphylococcus we can use to root the tree**
 ```
 echo "GCF_000007645.1" >> refseq_accessions.txt
+```
 
+**Putting our genome location into a text file**
+```
 ls assembly_fasta/* > our-input-genome-files.txt
 ```
 
