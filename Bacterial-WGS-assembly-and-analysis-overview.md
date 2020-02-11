@@ -13,11 +13,11 @@ Processing code specific to each genome can be found below. Feel free to try to 
 
 Our general steps include:
 
-1. [Quality-trimming and filtering](Bacterial-WGS-assembly-and-analysis#1-quality-trimming-and-filtering)
-2. [Assembly](Bacterial-WGS-assembly-and-analysis#2-assembly)
-3. [Evaluation and assigning taxonomy](Bacterial-WGS-assembly-and-analysis#3-evaluation-and-assigning-taxonomy)
-4. [Making a tree](Bacterial-WGS-assembly-and-analysis#4-making-a-tree)
-5. [Annotation](Bacterial-WGS-assembly-and-analysis#5-annotation)
+1. [Quality-trimming and filtering](Bacterial-WGS-assembly-and-analysis-overview#1-quality-trimming-and-filtering)
+2. [Assembly](Bacterial-WGS-assembly-and-analysis-overview#2-assembly)
+3. [Evaluation and assigning taxonomy](Bacterial-WGS-assembly-and-analysis-overview#3-evaluation-and-assigning-taxonomy)
+4. [Making a tree](Bacterial-WGS-assembly-and-analysis-overview#4-making-a-tree)
+5. [Annotation](Bacterial-WGS-assembly-and-analysis-overview#5-annotation)
 
 
 ## 1. Quality-trimming and filtering
