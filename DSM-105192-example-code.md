@@ -25,8 +25,10 @@ cp /opt/workshop-genome-raw-data/DSM-105192_?.fastq.gz raw_reads/
 ```
 mkdir trimmed_reads/
 
-bbduk.sh -Xmx29g in=raw_reads/DSM-105192_1.fastq.gz in2=raw_reads/DSM-105192_2.fastq.gz \
-         out1=trimmed_reads/DSM-105192_1.bbduk.fq.gz out2=trimmed_reads/DSM-105192_2.ddbuk.fq.gz \
+bbduk.sh -Xmx29g in=raw_reads/DSM-105192_1.fastq.gz \
+         in2=raw_reads/DSM-105192_2.fastq.gz \
+         out1=trimmed_reads/DSM-105192_1.bbduk.fq.gz \
+         out2=trimmed_reads/DSM-105192_2.ddbuk.fq.gz \
          ktrim=l qtrim=rl trimq=10 minlength=80 \
          ref=/opt/miniconda3/envs/assembly/opt/bbmap-38.76-0/resources/adapters.fa
 ```
@@ -34,10 +36,8 @@ bbduk.sh -Xmx29g in=raw_reads/DSM-105192_1.fastq.gz in2=raw_reads/DSM-105192_2.f
 ## Assembly
 
 ```
-spades.py -o DSM-105192.spades --isolate \
-          -1 trimmed_reads/DSM-105192_1.bbduk.fq.gz \
-          -2 trimmed_reads/DSM-105192_2.ddbuk.fq.gz \
-          -t 24 -m 48
+spades.py -o DSM-105192.spades --isolate -1 trimmed_reads/DSM-105192_1.bbduk.fq.gz \
+          -2 trimmed_reads/DSM-105192_2.ddbuk.fq.gz -t 24 -m 48
 ```
 
 ## Evaluation
@@ -61,8 +61,10 @@ checkm lineage_wf -t 20 -x spadescontigs.fa assembly_fasta/ checkm_output/ \
                   --tab_table -f checkm-quality-est-out.tsv
                   
 cat checkm-quality-est-out.tsv
+```
 
-# or like this to have bash try to organize by column for us
+**Or we can use** `column` **like this to try to organize by column for us**
+```
 column -ts $'\t' checkm-quality-est-out.tsv
 ```
 
@@ -79,10 +81,12 @@ cat DSM-105192-tax.tsv
 *Don't worry about this ugly* `esearch` *command. None of us remember how to do this part off the top of our heads* 😊  
 
 ```
-esearch -query 'Bacillaceae[ORGN] AND "latest refseq"[filter] AND "complete genome"[filter] AND \
+esearch -query 'Bacillaceae[ORGN] AND "latest refseq"[filter] AND \
+        "complete genome"[filter] AND \
         ("reference genome"[filter] OR "representative genome"[filter]) AND \
-        (latest[filter] AND all[filter] NOT anomalous[filter])' -db assembly | esummary | \
-        xtract -pattern DocumentSummary -def "NA" -element AssemblyAccession > refseq_accessions.txt
+        (latest[filter] AND all[filter] NOT anomalous[filter])' -db assembly | \
+        esummary | xtract -pattern DocumentSummary -def "NA" \
+        -element AssemblyAccession > refseq_accessions.txt
 ```
 
 **Adding a Staphylococcus we can use to root the tree**
@@ -97,10 +101,8 @@ ls assembly_fasta/* > our-input-genome-files.txt
 
 **Creating tree with our new genome and references**
 ```
-GToTree -a refseq_accessions.txt \
-        -f our-input-genome-files.txt -H Firmicutes \
-        -t -L Genus,Species -j 20 \
-        -o Bacillaceae-DSM-105192-GToTree-out
+GToTree -a refseq_accessions.txt -f our-input-genome-files.txt -H Firmicutes \
+        -t -L Genus,Species -j 20 -o Bacillaceae-DSM-105192-GToTree-out
 ```
 
 **Making a color mapping file to highlight our new genome when viewing the tree**
