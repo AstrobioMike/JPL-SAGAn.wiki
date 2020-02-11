@@ -11,6 +11,7 @@ The 2020 **S**pacecraft-**A**ssociated **G**enome **A**nalysis (SAGAn) workshop 
 # Wiki contents
 
 * [**Schedule**](schedule)
+* [**General assembly and analysis overview**](Bacterial-WGS-assembly-and-analysis-overview)
 * [**Our isolates and groups**](our-isolates-and-groups)
 * [**Accessing our cloud computers**](accessing-our-cloud-computers)
   * [**Cloud computer links**](cloud-computer-links)
