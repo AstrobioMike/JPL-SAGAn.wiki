@@ -34,3 +34,5 @@ We are using a program called [GToTree](https://github.com/AstrobioMike/GToTree/
 
 ## 5. Annotation
 We are uploading our genomes to [RAST](http://rast.theseed.org/FIG/rast.cgi) (**R**apid **A**nnotation using **S**ubsystem **T**echnology) to perform our genome annotation. 
+
+[Download](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105190-GCF_003429095.1_ASM342909v1_genomic.fna.gz)
