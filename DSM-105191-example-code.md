@@ -77,10 +77,14 @@ esearch -query 'Bacillaceae[ORGN] AND "latest refseq"[filter] AND "complete geno
         ("reference genome"[filter] OR "representative genome"[filter]) AND \
         (latest[filter] AND all[filter] NOT anomalous[filter])' -db assembly | esummary | \
         xtract -pattern DocumentSummary -def "NA" -element AssemblyAccession > refseq_accessions.txt
+```
 
 **Adding a Staphylococcus we can use to root the tree**
+```
 echo "GCF_000007645.1" >> refseq_accessions.txt
-
+```
+**Putting our genome location into a text file**
+```
 ls assembly_fasta/* > our-input-genome-files.txt
 ```
 
