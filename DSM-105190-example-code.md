@@ -60,8 +60,10 @@ checkm lineage_wf -t 20 -x spadescontigs.fa assembly_fasta/ checkm_output/ \
                   --tab_table -f checkm-quality-est-out.tsv
                   
 cat checkm-quality-est-out.tsv
+```
 
-# or like this to have bash try to organize by column for us
+**Or we can use** `column` **like this to try to organize by column for us**
+```
 column -ts $'\t' checkm-quality-est-out.tsv
 ```
 
