@@ -4,13 +4,14 @@
 conda activate assembly
 ```
 
-
+**Create and enter a new working directory**
 ```
 cd
 mkdir DSM-105190_assembly/
 cd DSM-105190_assembly/
 ```
 
+**Make a directory for the raw reads and copy them over**
 ```
 mkdir raw_reads
 cp /opt/workshop-genome-raw-data/DSM-105190_?.fastq.gz raw_reads/
@@ -38,12 +39,13 @@ spades.py -o DSM-105190.spades --isolate -1 trimmed_reads/DSM-105190_1.bbduk.fq.
 
 ## Evaluation
 
+**Putting our primary assembly output fasta into its own directory**
 ```
 mkdir assembly_fasta
 cp DSM-105190.spades/contigs.fasta assembly_fasta/DSM-105190-spadescontigs.fa
 ```
 
-**Quick look at some assembly summary stats**
+**Taking a quick look at some assembly summary stats**
 ```
 bit-summarize-assembly -i assembly_fasta/DSM-105190-spadescontigs.fa
 ```
@@ -60,7 +62,7 @@ cat checkm-quality-est-out.tsv
 column -ts $'\t' checkm-quality-est-out.tsv
 ```
 
-**Grabbing taxonomy results**
+**Copying over taxonomy results**
 ```
 cp /opt/workshop-genome-results/DSM-105190_assembly/DSM-105190-tax.tsv .
 
@@ -78,19 +80,19 @@ esearch -query 'Bacillaceae[ORGN] AND "latest refseq"[filter] AND "complete geno
         (latest[filter] AND all[filter] NOT anomalous[filter])' -db assembly | esummary | \
         xtract -pattern DocumentSummary -def "NA" -element AssemblyAccession > refseq_accessions.txt
 
-# adding a Staphylococcus we can use to root the tree
+**Adding a Staphylococcus we can use to root the tree**
 echo "GCF_000007645.1" >> refseq_accessions.txt
         
 ls assembly_fasta/* > our-input-genome-files.txt
 ```
 
-**Creating tree with our new genome and references**
+**Creating a tree with our new genome and references**
 ```
 GToTree -a refseq_accessions.txt -f our-input-genome-files.txt -H Firmicutes \
         -t -L Genus,Species -j 20 -o Bacillaceae-DSM-105190-GToTree-out
 ```
 
-**Making color file to easily highlight our tree when viewing**
+**Making a color mapping file to highlight our new genome when viewing the tree**
 ```
 echo "DSM-105190-spadescontigs" > ids-to-color.txt
 
