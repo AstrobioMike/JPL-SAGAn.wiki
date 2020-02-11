@@ -6,6 +6,7 @@ conda activate assembly
 
 **Create and enter a new working directory**
 ```
+cd
 mkdir DSM-105192_assembly/
 cd DSM-105192_assembly/
 ```
