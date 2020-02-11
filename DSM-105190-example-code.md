@@ -24,8 +24,10 @@ cp /opt/workshop-genome-raw-data/DSM-105190_?.fastq.gz raw_reads/
 ```
 mkdir trimmed_reads/
 
-bbduk.sh -Xmx29g in=raw_reads/DSM-105190_1.fastq.gz in2=raw_reads/DSM-105190_2.fastq.gz \
-         out1=trimmed_reads/DSM-105190_1.bbduk.fq.gz out2=trimmed_reads/DSM-105190_2.ddbuk.fq.gz \
+bbduk.sh -Xmx29g in=raw_reads/DSM-105190_1.fastq.gz \
+         in2=raw_reads/DSM-105190_2.fastq.gz \
+         out1=trimmed_reads/DSM-105190_1.bbduk.fq.gz \
+         out2=trimmed_reads/DSM-105190_2.ddbuk.fq.gz \
          ktrim=l qtrim=rl trimq=10 minlength=80 \
          ref=/opt/miniconda3/envs/assembly/opt/bbmap-38.76-0/resources/adapters.fa
 ```
@@ -54,7 +56,8 @@ bit-summarize-assembly -i assembly_fasta/DSM-105190-spadescontigs.fa
 ```
 mkdir checkm_output
 
-checkm lineage_wf -t 20 -x spadescontigs.fa assembly_fasta/ checkm_output/ --tab_table -f checkm-quality-est-out.tsv
+checkm lineage_wf -t 20 -x spadescontigs.fa assembly_fasta/ checkm_output/ \
+                  --tab_table -f checkm-quality-est-out.tsv
                   
 cat checkm-quality-est-out.tsv
 
@@ -75,17 +78,21 @@ cat DSM-105190-tax.tsv
 *Don't worry about this ugly* `esearch` *command. None of us remember how to do this part off the top of our heads* 😊
 
 ```
-esearch -query 'Bacillaceae[ORGN] AND "latest refseq"[filter] AND "complete genome"[filter] AND \
+esearch -query 'Bacillaceae[ORGN] AND "latest refseq"[filter] AND \
+        "complete genome"[filter] AND \
         ("reference genome"[filter] OR "representative genome"[filter]) AND \
-        (latest[filter] AND all[filter] NOT anomalous[filter])' -db assembly | esummary | \
-        xtract -pattern DocumentSummary -def "NA" -element AssemblyAccession > refseq_accessions.txt
+        (latest[filter] AND all[filter] NOT anomalous[filter])' -db assembly | \
+        esummary | xtract -pattern DocumentSummary -def "NA" \
+        -element AssemblyAccession > refseq_accessions.txt
 ```
 
 **Adding a Staphylococcus we can use to root the tree**
 ```
 echo "GCF_000007645.1" >> refseq_accessions.txt
 ```
+
 **Putting our genome location into a text file**
+```
 ls assembly_fasta/* > our-input-genome-files.txt
 ```
 
