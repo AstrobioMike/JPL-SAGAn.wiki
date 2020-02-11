@@ -98,3 +98,7 @@ echo "DSM-105190-spadescontigs" > ids-to-color.txt
 
 gtt-gen-itol-map -g ids-to-color.txt -o iToL-colors.txt
 ```
+
+---
+
+After we download our tree and color-mapping files to our local computers, we are going to load them into the [**I**nteractive **T**ree **o**f **L**ife (iToL) website](https://itol.embl.de/upload.cgi) to quickly visualize them.
