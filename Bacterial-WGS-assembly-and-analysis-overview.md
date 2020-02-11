@@ -27,7 +27,7 @@ We are using [SPAdes](http://cab.spbu.ru/software/spades/) to perform our isolat
 There are many ways to assess the quality of an assembly, and no one way tells us everything we might want to know. We will be using a small helper script from a [Bioinformatic Tools (bit)](https://github.com/AstrobioMike/bioinf_tools#bioinformatics-tools-bit) (`bit-summarize-assembly`) that quickly reports some basic assembly summary stats. Then we will be assessing the quality of the assembly in terms of a bacterial genome, which we expect it to be, with [CheckM](https://github.com/Ecogenomics/CheckM/wiki). And though we don't have the ability to run it altogether here, we used the **G**enome **T**axonomy **D**ata**b**ase **t**ool **k**it [GTDB-tk](https://github.com/Ecogenomics/GTDBTk#gtdb-tk) to assign taxonomy to our genome assemblies. 
 
 ## 4. Making a tree
-We are using a program called [GToTree](https://github.com/AstrobioMike/GToTree/wiki) in order to make a phylogenomic tree that places our new genomes within representative genomes from NCBI of close neighbors. 
+We are using a program called [GToTree](https://github.com/AstrobioMike/GToTree/wiki) in order to make a phylogenomic tree that places our new genomes within representative genomes from NCBI of close neighbors. We are going to use the [**I**nteractive **T**ree **o**f **L**ife (iToL) website](https://itol.embl.de/upload.cgi) to quickly visualize our new trees.  
 
 ## 5. Annotation
 We are uploading our genomes to [RAST](http://rast.theseed.org/FIG/rast.cgi) (**R**apid **A**nnotation using **S**ubsystem **T**echnology) to perform our genome annotation. 
