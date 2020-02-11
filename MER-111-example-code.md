@@ -6,6 +6,7 @@ conda activate assembly
 
 **Create and enter a new working directory**
 ```
+cd
 mkdir MER-111_assembly/
 cd MER-111_assembly/
 ```
