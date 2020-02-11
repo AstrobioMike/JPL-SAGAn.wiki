@@ -61,7 +61,7 @@ checkm lineage_wf -t 20 -x spadescontigs.fa assembly_fasta/ checkm_output/ \
 cat checkm-quality-est-out.tsv
 ```
 
-**Or we can use `column` like this to try to organize by column for us**
+**Or we can use** `column` **like this to try to organize by column for us**
 ```
 column -ts $'\t' checkm-quality-est-out.tsv
 ```
