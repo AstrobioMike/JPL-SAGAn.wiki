@@ -33,6 +33,14 @@ There are many ways to assess the quality of an assembly, and no one way tells u
 We are using a program called [GToTree](https://github.com/AstrobioMike/GToTree/wiki) in order to make a phylogenomic tree that places our new genomes within representative genomes from NCBI of close neighbors. We are going to use the [**I**nteractive **T**ree **o**f **L**ife (iToL) website](https://itol.embl.de/upload.cgi) to quickly visualize our new trees.  
 
 ## 5. Annotation
-We are uploading our genomes to [RAST](http://rast.theseed.org/FIG/rast.cgi) (**R**apid **A**nnotation using **S**ubsystem **T**echnology) to perform our genome annotation. 
+We are uploading our genome assemblies to [RAST](http://rast.theseed.org/FIG/rast.cgi) (**R**apid **A**nnotation using **S**ubsystem **T**echnology) to perform our genome annotation. Assemblies generated in very much the same way for this isolates have already been uploaded to NCBI, so we need to use those for our manuscript. So here we can download the NCBI-archived assemblies of our isolates we are going to upload to RAST for annotation by clicking on the appropriate genome.
 
-[Download](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105190-GCF_003429095.1_ASM342909v1_genomic.fna.gz)
+[DSM-105190 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105190-GCF_003429095.1_ASM342909v1_genomic.fna.gz)  
+
+[DSM-105191 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105191-GCF_003429085.1_ASM342908v1_genomic.fna.gz)  
+
+[DSM-105191 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105192-GCF_003429105.1_ASM342910v1_genomic.fna.gz)  
+
+[MER-111 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/MER-111-GCF_008710135.1_ASM871013v1_genomic.fna.gz)  
+
+[MER-TA-151 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/MER-TA-151-GCF_008710145.1_ASM871014v1_genomic.fna.gz)
