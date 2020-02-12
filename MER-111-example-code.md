@@ -21,7 +21,7 @@ cp /opt/workshop-genome-raw-data/MER-111_?.fastq.gz raw_reads/
 
 Sometimes it can be helpful to visualize the quality of our reads in order to help us decide how to quality-trim and filter them. [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is one commonly used program for doing that. Here we're going to make a directory to hold the output from that, and then run the program on our forward and reverse raw reads.
 
-This produces an html file for each read set that we can open on our local computers. We can either download them through our Jupyter web interface, or we can download the results with [this link here](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/downloadable-results/MER-111-fastqc-files.zip). 
+This produces an html file for each read set that we can open on our local computers. We can either download them through our Jupyter web interface, or we can download the results with [**this link here**](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/downloadable-results/MER-111-fastqc-files.zip). 
 
 ```
 mkdir fastqc_output/
@@ -120,8 +120,8 @@ echo "MER-111-spadescontigs" > ids-to-color.txt
 gtt-gen-itol-map -g ids-to-color.txt -o iToL-colors.txt
 ```
 
-We can download our tree and color file to our local computers through the Jupyter web interface, or we can download them by clicking [this link here](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/downloadable-results/MER-111-tree-files.zip).
+We can download our tree and color file to our local computers through the Jupyter web interface, or we can download them by clicking [**this link here**](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/downloadable-results/MER-111-tree-files.zip).
 
 ---
 
-After we download our tree and color-mapping files to our local computers, we are going to load them into the [**I**nteractive **T**ree **o**f **L**ife (iToL) website](https://itol.embl.de/upload.cgi) to quickly visualize them.
+After we download our tree and color-mapping files to our local computers, we are going to load them into the [**I**nteractive **T**ree **o**f **L**ife (iToL) website](https://itol.embl.de/upload.cgi) to quickly visualize them. We can simply drag and drop the tree file (*-GToTree-out.tre) onto [the upload page](https://itol.embl.de/upload.cgi), and then once the tree loads we can drag and drop the color file (*-iToL-colors.txt) on top of it 🙂
