@@ -120,7 +120,7 @@ echo "DSM-105190-spadescontigs" > ids-to-color.txt
 gtt-gen-itol-map -g ids-to-color.txt -o iToL-colors.txt
 ```
 
-We can download our tree and color file to our local computers through the Jupyter web interface, or we can download them by clicking [this link here](https://github.com/AstrobioMike/JPL-SAGAn/blob/master/downloadable-results/DSM-105190-tree-files.zip).
+We can download our tree and color file to our local computers through the Jupyter web interface, or we can download them by clicking [this link here](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/downloadable-results/DSM-105190-tree-files.zip).
 
 ---
 
