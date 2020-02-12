@@ -35,12 +35,12 @@ We are using a program called [GToTree](https://github.com/AstrobioMike/GToTree/
 ## 5. Annotation
 We are uploading our genome assemblies to [RAST](http://rast.theseed.org/FIG/rast.cgi) (**R**apid **A**nnotation using **S**ubsystem **T**echnology) to perform our genome annotation. Assemblies generated in very much the same way for these isolates have already been uploaded to NCBI, so we need to use those for our manuscript. So here we can download the NCBI-archived assemblies of our isolates we are going to upload to RAST for annotation by clicking on the appropriate genome.
 
-[DSM-105190 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105190-GCF_003429095.1_ASM342909v1_genomic.fna.gz)  
+[Group 1 – DSM-105190 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105190-GCF_003429095.1_ASM342909v1_genomic.fna.gz)  
 
-[DSM-105191 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105191-GCF_003429085.1_ASM342908v1_genomic.fna.gz)  
+[Group 2 – DSM-105191 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105191-GCF_003429085.1_ASM342908v1_genomic.fna.gz)  
 
-[DSM-105191 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105192-GCF_003429105.1_ASM342910v1_genomic.fna.gz)  
+[Group 3 – DSM-105191 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105192-GCF_003429105.1_ASM342910v1_genomic.fna.gz)  
 
-[MER-111 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/MER-111-GCF_008710135.1_ASM871013v1_genomic.fna.gz)  
+[Group 4 – MER-111 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/MER-111-GCF_008710135.1_ASM871013v1_genomic.fna.gz)  
 
-[MER-TA-151 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/MER-TA-151-GCF_008710145.1_ASM871014v1_genomic.fna.gz)
+[Group 5 – MER-TA-151 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/MER-TA-151-GCF_008710145.1_ASM871014v1_genomic.fna.gz)
