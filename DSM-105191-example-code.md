@@ -1,8 +1,4 @@
 ## Setting up our starting environment
-**Activate conda environment**
-```
-conda activate assembly
-```
 
 **Create and enter a new working directory**
 ```
