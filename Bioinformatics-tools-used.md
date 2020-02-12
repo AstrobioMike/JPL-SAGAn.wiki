@@ -6,3 +6,12 @@
 * [GToTree](https://github.com/AstrobioMike/GToTree/wiki) – a user-friendly workflow for phylogenomics ([publication](https://doi.org/10.1093/bioinformatics/btz188))
 * [RAST](http://rast.theseed.org/FIG/rast.cgi) – fully automated service for annotating bacterial and archaeal genomes ([publication](https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-9-75))
 
+## How we installed everything
+We used the wonderful package and environment manager [conda](https://conda.io/en/latest/) to install all of the tools we needed. There is [excellent documentation](https://conda.io/projects/conda/en/latest/user-guide/index.html) available from the developers, and to get started, you can install a light-weight version called *miniconda* for your appropriate system, which can be found [here](https://conda.io/en/latest/miniconda.html).  
+
+Once conda is installed, here is the line that created our "assembly" conda environment:
+
+```
+conda create -y -n assembly -c conda-forge -c bioconda -c defaults -c astrobiomike \
+             fastqc bbmap spades checkm-genome bit gtotree python=3.7
+```
