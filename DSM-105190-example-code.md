@@ -65,7 +65,7 @@ checkm lineage_wf -t 20 -x spadescontigs.fa assembly_fasta/ checkm_output/ \
                   --tab_table -f checkm-quality-est-out.tsv
 ```
 
-**Let's take a look at it with** `cat`
+**Let's take a look at the results with** `cat`
 ```
 cat checkm-quality-est-out.tsv
 ```
