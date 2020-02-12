@@ -64,14 +64,15 @@ mkdir checkm_output
 
 checkm lineage_wf -t 20 -x spadescontigs.fa assembly_fasta/ checkm_output/ \
                   --tab_table -f checkm-quality-est-out.tsv
-                  
+```
+
+**Let's take a look at the results with** `cat`
+```
 cat checkm-quality-est-out.tsv
 ```
 
-**Or we can use** `column` **like this to try to organize by column for us**
-```
-column -ts $'\t' checkm-quality-est-out.tsv
-```
+>**PRACTICE:** How can we cut out just the columns of "Bin Id", "Completeness", and "Contamination"?  
+<br>
 
 **Copying over taxonomy results**
 ```
@@ -121,4 +122,4 @@ We can download our tree and color file to our local computers through the Jupyt
 
 ---
 
-After we download our tree and color-mapping files to our local computers, we are going to load them into the [**I**nteractive **T**ree **o**f **L**ife (iToL) website](https://itol.embl.de/upload.cgi) to quickly visualize them. We can simply drag and drop the tree file (*-GToTree-out.tre) onto [the upload page](https://itol.embl.de/upload.cgi), and then once the tree loads we can drag and drop the color file (*-iToL-colors.txt) on top of it 🙂
+After we download our tree and color-mapping files to our local computers, we are going to load them into the [**I**nteractive **T**ree **o**f **L**ife (iToL) website](https://itol.embl.de/upload.cgi) to quickly visualize them. We can simply drag and drop the tree file (\*-GToTree-out.tre) onto [the upload page](https://itol.embl.de/upload.cgi), and then once the tree loads we can drag and drop the color file (\*-iToL-colors.txt) on top of it 🙂
