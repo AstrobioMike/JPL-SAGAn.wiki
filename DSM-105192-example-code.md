@@ -26,6 +26,8 @@ mkdir fastqc_output/
 fastqc -o fastqc_output/ -t 2 raw_reads/DSM-105192_1.fastq.gz raw_reads/DSM-105192_2.fastq.gz
 ```
 
+This produces an html file for each read set that we can open on our local computers. We can either download them through our Jupyter web interface, or we can download the results with [this link here](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/downloadable-results/DSM-105192-fastqc-files.zip). 
+
 >**NOTE:** Whenever there is a `\` at the end of some of the lines like in the `bbduk.sh` command below, that can be ignored. It is just there so the command can be copy-and-pasted with no errors. The `\` is a special character telling the command line to ignore the return character that immediately follows it. If that `\` weren't there, the computer would be trying to execute the command before we finished entering all the arguments.
 
 
@@ -118,6 +120,8 @@ echo "DSM-105192-spadescontigs" > ids-to-color.txt
 
 gtt-gen-itol-map -g ids-to-color.txt -o iToL-colors.txt
 ```
+
+We can download our tree and color file to our local computers through the Jupyter web interface, or we can download them by clicking [this link here](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/downloadable-results/DSM-105192-tree-files.zip).
 
 ---
 
