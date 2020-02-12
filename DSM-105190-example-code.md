@@ -63,14 +63,15 @@ mkdir checkm_output
 
 checkm lineage_wf -t 20 -x spadescontigs.fa assembly_fasta/ checkm_output/ \
                   --tab_table -f checkm-quality-est-out.tsv
-                  
+```
+
+**Let's take a look at it with** `cat`
+```
 cat checkm-quality-est-out.tsv
 ```
 
-**Or we can use** `column` **like this to try to organize by column for us**
-```
-column -ts $'\t' checkm-quality-est-out.tsv
-```
+>**PRACTICE:** How can we cut out just the columns of "Bin Id", "Completeness", and "Contamination"?  
+<br>
 
 **Copying over taxonomy results**
 ```
