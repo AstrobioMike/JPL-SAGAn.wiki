@@ -19,6 +19,13 @@ cp /opt/workshop-genome-raw-data/MER-111_?.fastq.gz raw_reads/
 
 ## Quality-trimming and filtering
 
+Sometimes it can be helpful to visualize the quality of our reads in order to help us decide how to quality-trim and filter them. [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is one commonly used program for doing that. Here we're going to make a directory to hold the output from that, and then run the program on our forward and reverse raw reads.
+
+```
+mkdir fastqc_output/
+fastqc -o fastqc_output/ -t 2 raw_reads/MER-111_1.fastq.gz raw_reads/MER-111_2.fastq.gz
+```
+
 >**NOTE:** Whenever there is a `\` at the end of some of the lines like in the `bbduk.sh` command below, that can be ignored. It is just there so the command can be copy-and-pasted with no errors. The `\` is a special character telling the command line to ignore the return character that immediately follows it. If that `\` weren't there, the computer would be trying to execute the command before we finished entering all the arguments.
 
 ```
