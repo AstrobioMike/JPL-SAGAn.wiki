@@ -17,4 +17,5 @@ The 2020 **S**pacecraft-**A**ssociated **G**enome **A**nalysis (SAGAn) workshop 
 * [**General assembly and analysis overview**](Bacterial-WGS-assembly-and-analysis-overview)
 * [**Reading material**](reading-material)
 * [**Bioinformatics tools used**](bioinformatics-tools-used)
+  * [**How we installed everything**](Bioinformatics-tools-used#how-we-installed-everything)
 * [**Citing cloud provider**](citing-cloud-provider)
