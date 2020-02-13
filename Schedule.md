@@ -12,7 +12,7 @@
 | **Time** | **Activity** |
 |:---------:|:------------:|
 | 8:30-9:00 am | Arrive at JPL, badging<br>(please reach JPL by 8:45 am) |
-| 9:00-11:30 am | Genome annotation ([RAST exploration](http://rast.theseed.org/FIG/rast.cgi))|
+| 9:00-11:30 am | Genome annotation ([RAST](http://rast.theseed.org/FIG/rast.cgi) exploration)|
 | 11:30-12:00 pm | Lunch |
 | 12:00-1:00 pm | Finalize data analysis and annotation results |
 | 1:00-1:30 pm | Coffee break and gift shop visit |
