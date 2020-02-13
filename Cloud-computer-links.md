@@ -1,14 +1,4 @@
-<p align="center">
-<b>Will be updated prior to start of workshop.</b>
-</p>
-
----
-
-| **User** | Link to Jupyter | IP |
-|:--------|:-------:|:-------:|
-| Mike Lee | [link](http://129.114.17.127:8000/lab/) | 129.114.17.127 |
-| Guillaume Jospin | [link](http://149.165.157.101:8000/lab/) | 149.165.157.101 |
-| NEW Guillaume Jospin | [link](http://129.114.17.87:8000/lab/) | 129.114.17.87 |
+Here are the links to our cloud computers. Find your name and click the link next to it.
 
 ## Group 1 – DSM-105190
 | User | Link to Jupyter | IP |
