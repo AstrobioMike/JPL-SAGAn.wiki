@@ -2,7 +2,7 @@
 | **Time** | **Activity** |
 |:---------:|:------------:|
 | 8:30-9:00 am | Arrive at JPL, badging<br>(please reach JPL by 8:45 am) |
-| 9:00-10:00 am | Welcome and introduction to JPL, GESAM, WGS |
+| 9:00-10:00 am | Welcome and introduction to JPL, GESAM (**G**enome **E**ncyclopedia of **S**pacecraft-**A**ssociated **M**icrobes), WGS (**W**hole **G**enome **S**equencing)|
 | 10:00-12:00 pm | [Unix crash course](https://astrobiomike.github.io/unix/unix-intro) |
 | 12:00-12:30 pm | Lunch |
 | 12:30-1:30 pm | Visit JPL SAF and the Center of the Universe! |
