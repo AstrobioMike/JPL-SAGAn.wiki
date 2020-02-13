@@ -13,49 +13,50 @@
 ## Group 1
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
-| Elinne Coral Becket | [link](http://:8000/lab/) |  |
-| Marcus J Stanley Cohen | [link](http://:8000/lab/) |  |
-| Tiffany Rose Farr | [link](http://:8000/lab/) |  |
-| Keneshia Johnson | [link](http://:8000/lab/) |  |
+| Elinne Coral Becket | [link](http://129.114.17.129:8000/lab/) | 129.114.17.129 |
+| Marcus J Stanley Cohen | [link](http://149.165.157.142:8000/lab/) | 149.165.157.142 |
+| Tiffany Rose Farr | [link](http://149.165.157.156:8000/lab/) | 149.165.157.156 |
+| Keneshia Johnson | [link](http://149.165.157.169:8000/lab/) | 149.165.157.169 |
 
 ## Group 2
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
-| Tyeshea Farmer | [link](http://:8000/lab/) |  |
-| Guillaume Jerome Jospin | [link](http://:8000/lab/) |  |
-| Betsy Read | [link](http://:8000/lab/) |  |
-| Sergio Serrato-Arroyo | [link](http://:8000/lab/) |  |
+| Tyeshea Farmer | [link](http://129.114.17.8:8000/lab/) | 129.114.17.8 |
+| Guillaume Jerome Jospin | [link](http://129.114.17.87:8000/lab/) | 129.114.17.87 |
+| Betsy Read | [link](http://129.114.17.42:8000/lab/) | 129.114.17.42 |
+| Sergio Serrato-Arroyo | [link](http://129.114.17.71:8000/lab/) | 129.114.17.71 |
 
 ## Group 3
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
-| Camille Juliet Burke | [link](http://:8000/lab/) |  |
-| Sophia Hernandez | [link](http://:8000/lab/) |  |
-| Lauren McKee | [link](http://:8000/lab/) |  |
-| Jeffrey Parker Jaureguy | [link](http://:8000/lab/) |  |
+| Camille Juliet Burke | [link](http://129.114.17.140:8000/lab/) | 129.114.17.140 |
+| Sophia Hernandez | [link](http://129.114.17.136:8000/lab/) | 129.114.17.136 |
+| Lauren McKee | [link](http://149.165.157.198:8000/lab/) | 149.165.157.198 |
+| Jeffrey Parker Jaureguy | [link](http://149.165.157.77:8000/lab/) | 149.165.157.77 |
 
 ## Group 4
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
-| Jasmin Clark | [link](http://:8000/lab/) |  |
-| David Arthur Coil | [link](http://:8000/lab/) |  |
-| Afshin Khan | [link](http://:8000/lab/) |  |
-| Dylan Steinecke | [link](http://:8000/lab/) |  |
+| Jasmin Clark | [link](http://149.165.157.181:8000/lab/) | 149.165.157.181 |
+| David Arthur Coil | [link](http://149.165.157.152:8000/lab/) | 149.165.157.152 |
+| Afshin Khan | [link](http://149.165.157.201:8000/lab/) | 149.165.157.201 |
+| Dylan Steinecke | [link](http://149.165.157.230:8000/lab/) | 149.165.157.230 |
 
 ## Group 5
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
-| Courtney Eggleston | [link](http://:8000/lab/) |  |
+| Courtney Eggleston | [link](http://129.114.17.41:8000/lab/) | 129.114.17.41 |
 | Mike Lee | [link](http://129.114.17.127:8000/lab/) | 129.114.17.127 |
-| Erin O'Brien | [link](http://:8000/lab/) |  |
-| Roxane Kimi Saisho | [link](http://:8000/lab/) |  |
+| Erin O'Brien | [link](http://129.114.17.188:8000/lab/) | 129.114.17.188 |
+| Roxane Kimi Saisho | [link](http://129.114.17.165:8000/lab/) | 129.114.17.165 |
 
 ## Extras
->If taking one, tell Mike to mark it as used.
+>If taking one, tell Mike to mark it as used.  
+
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
-| Backup 1 | [link](http://:8000/lab/) |  |
-| Backup 2 | [link](http://:8000/lab/) |  |
-| Backup 3 | [link](http://:8000/lab/) |  |
-| Backup 4 | [link](http://:8000/lab/) |  |
-| Backup 5 | [link](http://:8000/lab/) |  |
+| Backup 1 | [link](http://129.114.17.85:8000/lab/) | 129.114.17.85 |
+| Backup 2 | [link](http://129.114.17.94:8000/lab/) | 129.114.17.94 |
+| Backup 3 | [link](http://129.114.17.110:8000/lab/) | 129.114.17.110 |
+| Backup 4 | [link](http://149.165.157.189:8000/lab/) | 149.165.157.189 |
+| Backup 5 | [link](http://149.165.157.176:8000/lab/) | 149.165.157.176 |
