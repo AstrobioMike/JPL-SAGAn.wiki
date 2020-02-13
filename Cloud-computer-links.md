@@ -10,7 +10,7 @@
 | Guillaume Jospin | [link](http://149.165.157.101:8000/lab/) | 149.165.157.101 |
 | NEW Guillaume Jospin | [link](http://129.114.17.87:8000/lab/) | 129.114.17.87 |
 
-## Group 1
+## Group 1 – DSM-105190
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
 | Elinne Coral Becket | [link](http://129.114.17.129:8000/lab/) | 129.114.17.129 |
@@ -18,7 +18,7 @@
 | Tiffany Rose Farr | [link](http://149.165.157.156:8000/lab/) | 149.165.157.156 |
 | Keneshia Johnson | [link](http://149.165.157.169:8000/lab/) | 149.165.157.169 |
 
-## Group 2
+## Group 2 – DSM-105191
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
 | Tyeshea Farmer | [link](http://129.114.17.8:8000/lab/) | 129.114.17.8 |
@@ -26,7 +26,7 @@
 | Betsy Read | [link](http://129.114.17.42:8000/lab/) | 129.114.17.42 |
 | Sergio Serrato-Arroyo | [link](http://129.114.17.71:8000/lab/) | 129.114.17.71 |
 
-## Group 3
+## Group 3 – DSM-105192
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
 | Camille Juliet Burke | [link](http://129.114.17.140:8000/lab/) | 129.114.17.140 |
@@ -34,7 +34,7 @@
 | Lauren McKee | [link](http://149.165.157.198:8000/lab/) | 149.165.157.198 |
 | Jeffrey Parker Jaureguy | [link](http://149.165.157.77:8000/lab/) | 149.165.157.77 |
 
-## Group 4
+## Group 4 – MER-111
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
 | Jasmin Clark | [link](http://149.165.157.181:8000/lab/) | 149.165.157.181 |
@@ -42,7 +42,7 @@
 | Afshin Khan | [link](http://149.165.157.201:8000/lab/) | 149.165.157.201 |
 | Dylan Steinecke | [link](http://149.165.157.230:8000/lab/) | 149.165.157.230 |
 
-## Group 5
+## Group 5 – MER-TA-151
 | User | Link to Jupyter | IP |
 |:---:|:----:|:---:|
 | Courtney Eggleston | [link](http://129.114.17.41:8000/lab/) | 129.114.17.41 |
