@@ -1,6 +1,9 @@
 **This page holds the general overview of our process of going from raw reads through to analyzing an assembled genome.**
 
 ---
+
+[Intro presentation](https://docs.google.com/presentation/d/13VtUTFRrux1BqN21bmvlFE6w_nb9QVJoVQOMfx_y-XI/edit?usp=sharing)
+
 Processing code specific to each genome can be found below. Feel free to try to build the commands needed yourself and/or follow along on your appropriate genome page and copy-and-paste at will. This isn't a typing test, it's more about overall concepts 🙂
 
 [Group 1 – DSM-105190](DSM-105190-example-code)  
