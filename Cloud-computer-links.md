@@ -1,4 +1,4 @@
-Here are the links to our cloud computers. Find your name and click the link next to it. We'll tell you the password in the room!
+Here are the links to our cloud computers. Find your name and click the link next to it. 
 
 ## Group 1 – DSM-105190
 | User | Link to Jupyter | IP |
