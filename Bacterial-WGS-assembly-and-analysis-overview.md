@@ -1,7 +1,7 @@
 **This page holds the general overview of our process of going from raw reads through to analyzing an assembled genome.**
 
 ---
-[PAPER Draft](https://docs.google.com/document/d/1srqD6Tszb7YqhjyskS6Eo7raFhWt9TEr5_T5ppsMywQ/edit?usp=sharing)
+[PAPER Draft](https://docs.google.com/document/d/1XoevsF63Aq7yxR1BIisKfmtgLmkLtWZZoddu1GYy0QY/edit?usp=sharing)
 
 [Workshop Data](https://docs.google.com/spreadsheets/d/1Ium6WpG6KScZjyTYVGif0G5k_KAazegtH-7K232p0Ys/edit?usp=sharing)
 
@@ -45,7 +45,7 @@ We are using a program called [GToTree](https://github.com/AstrobioMike/GToTree/
 ## 5. Annotation
 We are uploading our genome assemblies to [RAST](http://rast.theseed.org/FIG/rast.cgi) (**R**apid **A**nnotation using **S**ubsystem **T**echnology) to perform our genome annotation. Assemblies generated in very much the same way for these isolates have already been uploaded to NCBI, so we need to use those for our manuscript. So here we can download the NCBI-archived assemblies of our isolates we are going to upload to RAST for annotation by clicking on the appropriate genome.
 
-[RAST Guide](https://docs.google.com/document/d/1XoevsF63Aq7yxR1BIisKfmtgLmkLtWZZoddu1GYy0QY/edit?usp=sharing)
+[RAST Guide](https://docs.google.com/document/d/1srqD6Tszb7YqhjyskS6Eo7raFhWt9TEr5_T5ppsMywQ/edit?usp=sharing)
 
 [Group 1 – DSM-105190 RefSeq fasta file](https://github.com/AstrobioMike/JPL-SAGAn/raw/master/refseq-assemblies/DSM-105190-GCF_003429095.1_ASM342909v1_genomic.fna.gz)  
 
